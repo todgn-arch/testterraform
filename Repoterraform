@@ -1,0 +1,8 @@
+.
+├── .github/workflows/  # Pipelines CI/CD
+├── terraform/
+│   ├── main.tf         # Définitions des ressources (S3, GitLab, EC2)
+│   ├── variables.tf    # Déclarations des variables
+│   ├── outputs.tf      # Sorties (IP de GitLab, Nom du bucket)
+│   └── providers.tf    # Configuration AWS & GitHub
+└── README.md
